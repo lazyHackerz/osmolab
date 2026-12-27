@@ -43,7 +43,7 @@ already use and either uses the matching packaged `osmo-trx-uhd` or builds
 ## Install
 
 ```bash
-git clone https://github.com/<you>/osmolab.git
+git clone https://github.com/lazyHackerz/osmolab.git
 cd osmolab
 # review and edit settings first (see Configuration)
 nano lab.conf
