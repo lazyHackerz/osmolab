@@ -1,6 +1,6 @@
-# osmolab — 2G GSM/GPRS Mobile Network using for USRP B210
+# osmolab — 2G GSM/GPRS Mobile Network using USRP B210
 
-`osmolab` is an automated installer and set of operations scripts that stand up a
+`osmolab` is an automated installer and set of operations scripts that deploy a
 self-contained 2G **GSM + GPRS** network on a single Ubuntu machine and an Ettus
 **USRP B210**, built entirely from the maintained [Osmocom](https://osmocom.org)
 stack. It is intended for RF conformance, interoperability and security testing of
