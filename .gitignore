@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Local runtime state / generated files (should never be committed)
+*.bak
+*.bak-*
+*.log
+*.pcap
+
+# Editor / OS cruft
+*~
+.*.swp
+.DS_Store
+
+# Never commit real lab data (keep only the placeholder templates in the repo)
+# If you keep a filled-in copy locally, name it like these and it stays untracked:
+lab.local.conf
+subscribers.local.csv
+hlr.db

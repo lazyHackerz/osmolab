@@ -1,0 +1,11 @@
+# /etc/osmolab/subscribers.csv - authorized laboratory SIM cards.
+# One row per programmable test SIM whose secret keys you own.
+# Applied to osmo-hlr on every osmolab-start (create or update, idempotent).
+#
+# algo: comp128v1 | comp128v2 | comp128v3   -> ki = 32 hex digits, opc empty
+#       milenage                            -> ki = K (32 hex), opc = OPc (32 hex)
+# SIMs not listed here are rejected by the network (no auto-provisioning).
+#
+# Example row format (do not uncomment; use your own SIM data):
+#   001010000012345,1001,milenage,<32-hex K>,<32-hex OPc>
+imsi,msisdn,algo,ki,opc
